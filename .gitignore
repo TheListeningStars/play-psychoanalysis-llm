@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# DraCor API cache -- regenerable, and large. src/corpus/dracor.py refetches.
+data/cache/
+
+# Generated corpus. Rebuilt by `python -m src.corpus.instances {shake,ibs}`,
+# which scripts/runpod_setup.sh runs. Keeping it out avoids committing 11 MB of
+# derived data that would go stale the moment the parser changes.
+data/corpus/*.jsonl
+
+# Activations and run outputs.
+results/activations/
+results/prefix_only*/
+*.npy
+*.pt
+*.npz
+
+# Office lock files
+~$*
+
+# NOTE: data/criticism/raw/ IS tracked, deliberately. It is the provenance for
+# every critic label, and tests/test_anchors.py asserts each quote appears
+# verbatim in the file it is attributed to -- that guarantee is unverifiable if
+# the sources are not in the repo.

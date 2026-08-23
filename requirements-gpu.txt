@@ -1,0 +1,12 @@
+# Rented H100 box. Install AFTER requirements.txt.
+# transformers 5.x requires torch >= 2.4 -- the local conda env has 2.2.1, which
+# is why transformers silently disables the torch backend there.
+-r requirements.txt
+torch>=2.4
+transformers>=4.44
+accelerate>=0.33
+safetensors>=0.4
+sentencepiece>=0.2
+# Steering path. Hooks alone cover most of it, but nnsight gives a cleaner
+# intervention API and remote execution if we want a 70B+ check via NDIF.
+nnsight>=0.3

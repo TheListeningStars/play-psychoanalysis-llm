@@ -1,0 +1,13 @@
+{
+  "author": "Samuel Johnson",
+  "title": "Notes to Shakespeare, Volume 01: Comedies",
+  "year": 1765,
+  "year_note": "Johnson's original notes from his 1765 edition of Shakespeare; this Gutenberg text reprints them.",
+  "source_url": "https://www.gutenberg.org/ebooks/7780",
+  "download_url": "https://www.gutenberg.org/cache/epub/7780/pg7780.txt",
+  "license_pd_status": "Public domain (US) — Project Gutenberg eBook #7780",
+  "retrieval_date": "2026-08-23",
+  "format": "plain text (Project Gutenberg)",
+  "plays_covered": ["Measure for Measure", "Twelfth Night", "The Winter's Tale", "The Merchant of Venice"],
+  "notes": "Johnson's notes are line-by-line/scene-by-scene textual and moral commentary keyed directly to specific speeches, not general character essays — very high scene-specificity, but terse (often a sentence or two per note) and focused on Johnson's moral judgments rather than psychology."
+}

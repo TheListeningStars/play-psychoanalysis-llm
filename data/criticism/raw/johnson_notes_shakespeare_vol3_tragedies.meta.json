@@ -1,0 +1,13 @@
+{
+  "author": "Samuel Johnson",
+  "title": "Notes to Shakespeare, Volume III: The Tragedies",
+  "year": 1765,
+  "year_note": "Johnson's original notes from his 1765 edition of Shakespeare; this Gutenberg text reprints them.",
+  "source_url": "https://www.gutenberg.org/ebooks/15566",
+  "download_url": "https://www.gutenberg.org/cache/epub/15566/pg15566.txt",
+  "license_pd_status": "Public domain (US) — Project Gutenberg eBook #15566",
+  "retrieval_date": "2026-08-23",
+  "format": "plain text (Project Gutenberg)",
+  "plays_covered": ["Hamlet", "Macbeth", "Othello", "King Lear"],
+  "notes": "Same style as Vol. 1: short notes keyed to specific lines/scenes across all four tragedies. Useful as the oldest datable critical voice in the corpus (1765), predating Romantic and psychoanalytic readings — good source of disagreement (Johnson is often much less sympathetic to a character than Hazlitt/Bradley/Jones are)."
+}

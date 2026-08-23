@@ -1,0 +1,11 @@
+# Local / analysis environment (no GPU needed).
+# Corpus building, label pipelines, and results analysis run here.
+lxml>=5.1
+requests>=2.31
+pytest>=8.0
+numpy>=1.26,<3
+scikit-learn>=1.4
+pandas>=2.2
+matplotlib>=3.8
+pyyaml>=6.0
+tqdm>=4.66

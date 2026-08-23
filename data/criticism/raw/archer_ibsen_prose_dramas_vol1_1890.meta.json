@@ -1,0 +1,12 @@
+{
+  "author": "William Archer (editor/translator)",
+  "title": "Ibsen's Prose Dramas, Vol. I: The League of Youth, The Pillars of Society, A Doll's House",
+  "year": 1890,
+  "source_url": "https://archive.org/details/ibsensprosedrama01ibse",
+  "download_url": "https://archive.org/download/ibsensprosedrama01ibse/ibsensprosedrama01ibse_djvu.txt",
+  "license_pd_status": "Public domain (US) — published 1890",
+  "retrieval_date": "2026-08-23",
+  "format": "OCR plain text (archive.org djvu.txt)",
+  "plays_covered": ["A Doll's House", "The Pillars of Society", "The League of Youth"],
+  "notes": "The front-matter 'Biographical Introduction' (before the play texts) is mostly biography of Ibsen, not scene-level criticism of A Doll's House specifically — lower value than the Hedda Gabler introduction in this corpus. Kept for completeness and because it is the standard authorized-translation edition; downstream labeling should lean on Shaw's Quintessence of Ibsenism for A Doll's House scene commentary instead."
+}

@@ -1,0 +1,12 @@
+{
+  "author": "William Hazlitt",
+  "title": "Characters of Shakespear's Plays",
+  "year": 1817,
+  "source_url": "https://www.gutenberg.org/ebooks/5085",
+  "download_url": "https://www.gutenberg.org/cache/epub/5085/pg5085.txt",
+  "license_pd_status": "Public domain (US) — published 1817, Project Gutenberg eBook #5085",
+  "retrieval_date": "2026-08-23",
+  "format": "plain text (Project Gutenberg)",
+  "plays_covered": ["Macbeth", "Othello", "Hamlet", "King Lear", "Measure for Measure", "Twelfth Night", "The Merchant of Venice", "The Winter's Tale"],
+  "notes": "One chapter per play, essayistic character criticism with frequent quotation of and comment on specific speeches/scenes. Covers all 8 of our target Shakespeare plays. Depth varies: Hamlet/Lear/Macbeth/Othello chapters are longer and more scene-engaged than the comedy chapters."
+}

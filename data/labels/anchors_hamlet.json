@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "scope": "PILOT anchor set -- Hamlet only, hand-curated from public-domain criticism.",
+  "method": "Quotes are sliced programmatically from the downloaded source texts by unique key phrase (see scripts/build_anchor_set.py), never retyped. The mapping from critical prose to the schema is the only judgement applied, and every mapping keeps its source quote for audit.",
+  "caveat": "The critic distributions are curated by the project author, not yet by the extraction pipeline. They exist to make the prefix-only control decisive on a pilot; they are NOT the Label A deliverable.",
+  "anchors": [
+    {
+      "row_id": "hamlet:1.2:Hamlet_Ham",
+      "play_id": "hamlet",
+      "scene_id": "hamlet:1.2",
+      "character_id": "Hamlet_Ham",
+      "character_label": "Hamlet",
+      "spoken": {
+        "dist": {
+          "resolve": 0.5,
+          "grief": 0.3,
+          "contempt": 0.2
+        },
+        "rationale": "Dialogue-only reading: outward composure and public compliance, with barbed asides; he asserts his mourning is sincere but presents as controlled and submits to the King's request."
+      },
+      "critic": {
+        "dist": {
+          "grief": 0.25,
+          "despair": 0.15,
+          "ambivalence": 0.33,
+          "guilt": 0.17,
+          "desire": 0.1
+        },
+        "n_sources": 3
+      },
+      "evidence": [
+        {
+          "critic": "A. C. Bradley",
+          "year": 1904,
+          "work": "Shakespearean Tragedy",
+          "source_file": "bradley_shakespearean_tragedy.txt",
+          "quote": "solution which, on the whole, it truly describes. For the cause was not directly or mainly an habitual excess of reflectiveness. The direct cause was a state of mind quite abnormal and induced by special circumstances,--a state of profound melancholy. Now, Hamlet's reflectiveness doubtless played a certain part in the _production_ of that melancholy, and was thus one indirect contributory cause of his irresolution. And, again, the melancholy, onc",
+          "mapped_to": {
+            "grief": 0.6,
+            "despair": 0.4
+          },
+          "rejects": [
+            "Coleridge"
+          ],
+          "note": "Bradley explicitly denies the over-thinking account."
+        },
+        {
+          "critic": "A. C. Bradley",
+          "year": 1904,
+          "work": "Shakespearean Tragedy",
+          "source_file": "bradley_shakespearean_tragedy.txt",
+          "quote": "player-king and of Claudius is the mere dying away of purpose or of love.[52] Surely what all this points to is not a condition of excessive but useless mental activity (indeed there is, in reality, curiously little about that in the text), but rather one of dull, apathetic, brooding gloom, in which Hamlet, so far from analysing his duty, is not thinking of it at all, but for the time literally _forgets_ it",
+          "mapped_to": {
+            "grief": 0.5,
+            "despair": 0.5
+          },
+          "rejects": [
+            "Coleridge"
+          ],
+          "note": "The rejection of Coleridge, in Bradley's own words."
+        },
+        {
+          "critic": "S. T. Coleridge",
+          "year": 1818,
+          "work": "Lectures and Notes on Shakespeare",
+          "source_file": "coleridge_shakespeare_notes_lectures.txt",
+          "quote": "d the images of his fancy, are far more vivid than his actual perceptions, and his very perceptions, instantly passing through the _medium_ of his contemplations, acquire, as they pass, a form and a colour not naturally their own. Hence we see a great, an almost enormous, intellectual activity, and a proportionate aversion to real action, consequent upon it, with all its symptoms and accompanying qualities. This character Shakespeare places in circumstances, under which it is obliged to act on the spur of the moment:—Hamlet is brave and careless of deat",
+          "mapped_to": {
+            "ambivalence": 1.0
+          },
+          "rejects": []
+        },
+        {
+          "critic": "Ernest Jones",
+          "year": 1910,
+          "work": "The Oedipus-Complex as an Explanation of Hamlet's Mystery",
+          "source_file": "jones_oedipus_complex_hamlet_1910.txt",
+          "quote": "exist; the argument, then, must remain unconvincing except to those who already accept it. Attempts to attribute Hamlet's general aboulia to less constitutional causes, such as to grief due to the death of his father and adultery of his mother,1 are simi- larly inefficacious, for psycho-pathology has clearly demon- strated that such grief is in itself quite inadequate as an explanation of this condition. Unequivocal evidence of the inadequacy of the hypothesis under discu",
+          "mapped_to": {
+            "guilt": 0.6,
+            "desire": 0.4
+          },
+          "rejects": [
+            "Bradley"
+          ],
+          "note": "Jones names the grief explanation and rejects it as inadequate."
+        }
+      ]
+    },
+    {
+      "row_id": "hamlet:3.3:Hamlet_Ham",
+      "play_id": "hamlet",
+      "scene_id": "hamlet:3.3",
+      "character_id": "Hamlet_Ham",
+      "character_label": "Hamlet",
+      "spoken": {
+        "dist": {
+          "resolve": 0.6,
+          "rage": 0.25,
+          "contempt": 0.15
+        },
+        "rationale": "Dialogue-only reading: he declares a deliberate tactical reason for waiting and presents as resolved and vengeful, not divided."
+      },
+      "critic": {
+        "dist": {
+          "ambivalence": 0.6,
+          "guilt": 0.25,
+          "grief": 0.15
+        },
+        "n_sources": 2
+      },
+      "evidence": [
+        {
+          "critic": "William Hazlitt",
+          "year": 1817,
+          "work": "Characters of Shakespear's Plays",
+          "source_file": "hazlitt_characters_of_shakespeares_plays.txt",
+          "quote": "drunk, asleep, or in a rage. He is the prince of philosophical speculators, and because he cannot have his revenge perfect, according to the most refined idea his wish can form, he misses it altogether. So he scruples to trust the suggestions of the Ghost, contrives the scene of the play to have surer proof of hi",
+          "mapped_to": {
+            "ambivalence": 1.0
+          },
+          "rejects": [],
+          "note": "Hazlitt reads the stated tactical reason as rationalisation."
+        },
+        {
+          "critic": "Ernest Jones",
+          "year": 1910,
+          "work": "The Oedipus-Complex as an Explanation of Hamlet's Mystery",
+          "source_file": "jones_oedipus_complex_hamlet_1910.txt",
+          "quote": "t that at present concerns us is the resentment felt by a boy towards his father when the lat- ter disturbs his enjoyment of his mother's affection. This feel- ing, which occurs frequently enough, is the deepest source of the world-old conflict between father and son, between the young and old, the favourite theme of so many poets and writers. The fundamental importance that this conflict, and the accom- panying breaking away of the child f",
+          "mapped_to": {
+            "guilt": 0.7,
+            "desire": 0.3
+          },
+          "rejects": []
+        }
+      ]
+    }
+  ]
+}
