@@ -192,10 +192,16 @@ class Steerer:
             for h in handles:
                 h.remove()
 
-        lp = torch.log_softmax(logits[0, :-1].float(), dim=-1)
+        # Only the continuation positions are scored, so slice BEFORE the fp32
+        # cast. Softmaxing every position materialises seq_len x vocab in fp32
+        # -- ~10 GB at a 16k prefix on a 150k-vocab model, twice over (.float()
+        # plus the log_softmax output) -- and then discards all but the last few
+        # rows. Same numbers, a fraction of the memory.
         tgt = full[0, 1:]
-        tok_lp = lp[torch.arange(len(tgt)), tgt]
-        return float(tok_lp[n_prompt - 1:].sum())
+        start = n_prompt - 1
+        lp = torch.log_softmax(logits[0, start:-1].float(), dim=-1)
+        tok_lp = lp[torch.arange(lp.shape[0], device=lp.device), tgt[start:]]
+        return float(tok_lp.sum())
 
 
 @dataclass

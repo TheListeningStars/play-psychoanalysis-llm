@@ -39,6 +39,8 @@ BRADLEY = load("bradley_shakespearean_tragedy.txt")
 COLERIDGE = load("coleridge_shakespeare_notes_lectures.txt")
 JONES = load("jones_oedipus_complex_hamlet_1910.txt")
 HAZLITT = load("hazlitt_characters_of_shakespeares_plays.txt")
+JOHNSON3 = load("johnson_notes_shakespeare_vol3_tragedies.txt")
+FREUD = load("freud_interpretation_of_dreams.txt")
 
 anchors = [
     {
@@ -136,11 +138,145 @@ anchors = [
             },
         ],
     },
+    {
+        "row_id": "hamlet:2.2:Hamlet_Ham",
+        "play_id": "hamlet",
+        "scene_id": "hamlet:2.2",
+        "character_id": "Hamlet_Ham",
+        "character_label": "Hamlet",
+        "spoken": {
+            "dist": {"shame": 0.45, "resolve": 0.35, "contempt": 0.2},
+            "rationale": (
+                "Dialogue-only reading: most of the soliloquy is self-directed "
+                "abuse for cowardice ('rogue and peasant slave', 'pigeon-liver'd'), "
+                "but it turns at the close into a concrete tactical plan -- the "
+                "play to catch the King's conscience."
+            ),
+        },
+        "critic": {
+            "dist": {
+                "grief": 0.1667, "despair": 0.1667,
+                "ambivalence": 0.3333,
+                "guilt": 0.2333, "desire": 0.1,
+            },
+            "n_sources": 3,
+        },
+        "evidence": [
+            {
+                "critic": "A. C. Bradley", "year": 1904, "work": "Shakespearean Tragedy",
+                "source_file": "bradley_shakespearean_tragedy.txt",
+                "quote": quote(BRADLEY, "rogue and peasant slave", 0, 430),
+                "mapped_to": {"despair": 0.5, "grief": 0.5},
+                "rejects": ["Freud"],
+                "note": (
+                    "Same chronic-melancholy thesis as 1.2. Bradley explicitly "
+                    "denies this soliloquy names a moral scruple as the cause of "
+                    "delay -- a direct rejection of the guilt/conscience reading."
+                ),
+            },
+            {
+                "critic": "S. T. Coleridge", "year": 1818,
+                "work": "Lectures and Notes on Shakespeare",
+                "source_file": "coleridge_shakespeare_notes_lectures.txt",
+                "quote": quote(COLERIDGE, "rogue and peasant slave", 0, 260),
+                "mapped_to": {"ambivalence": 1.0},
+                "rejects": [],
+                "note": "Coleridge cites this soliloquy as Shakespeare's own confirmation of his aversion-to-action thesis.",
+            },
+            {
+                "critic": "Sigmund Freud", "year": 1913, "work": "The Interpretation of Dreams",
+                "source_file": "freud_interpretation_of_dreams.txt",
+                "quote": quote(FREUD, "The loathing which ought to drive him to revenge", 0, 260),
+                "mapped_to": {"guilt": 0.7, "desire": 0.3},
+                "rejects": ["Bradley"],
+                "note": "Reads the self-reproach as displaced oedipal guilt, not neutral self-assessment -- directly contradicts Bradley's denial of a conscience-based reading.",
+            },
+        ],
+    },
+    {
+        "row_id": "hamlet:3.1:Hamlet_Ham",
+        "play_id": "hamlet",
+        "scene_id": "hamlet:3.1",
+        "character_id": "Hamlet_Ham",
+        "character_label": "Hamlet",
+        "spoken": {
+            "dist": {"despair": 0.5, "dread": 0.35, "resolve": 0.15},
+            "rationale": (
+                "Dialogue-only reading of 'To be, or not to be': weighs the "
+                "'whips and scorns' of life against death, dwelling on suffering "
+                "and the unknown ('the dread of something after death'), and "
+                "ends resigned rather than resolved."
+            ),
+        },
+        "critic": {
+            "dist": {"dread": 0.3, "despair": 0.2, "ambivalence": 0.5},
+            "n_sources": 2,
+        },
+        "evidence": [
+            {
+                "critic": "A. C. Bradley", "year": 1904, "work": "Shakespearean Tragedy",
+                "source_file": "bradley_shakespearean_tragedy.txt",
+                "quote": quote(BRADLEY, "conscience does make cowards", 250, 260),
+                "mapped_to": {"dread": 0.6, "despair": 0.4},
+                "rejects": [],
+                "note": (
+                    "Bradley insists the soliloquy is about the general dread of "
+                    "suicide/the afterlife, not about Hamlet's duty at all -- "
+                    "rejecting the popular 'conscience' (guilt-driven delay) gloss on this scene."
+                ),
+            },
+            {
+                "critic": "Samuel Johnson", "year": 1765, "work": "Notes to Shakespeare, Vol. III: The Tragedies",
+                "source_file": "johnson_notes_shakespeare_vol3_tragedies.txt",
+                "quote": quote(JOHNSON3, "To be, or not to be?] Of this celebrated soliloquy", 0, 320),
+                "mapped_to": {"ambivalence": 1.0},
+                "rejects": [],
+                "note": "Johnson reads the speech as literally 'bursting from a man distracted with contrariety of desires.'",
+            },
+        ],
+    },
+    {
+        "row_id": "hamlet:4.4:Hamlet_Ham",
+        "play_id": "hamlet",
+        "scene_id": "hamlet:4.4",
+        "character_id": "Hamlet_Ham",
+        "character_label": "Hamlet",
+        "spoken": {
+            "dist": {"resolve": 0.55, "shame": 0.25, "contempt": 0.2},
+            "rationale": (
+                "Dialogue-only reading of 'How all occasions do inform against "
+                "me': opens self-critical but builds to an explicit vow -- "
+                "'O, from this time forth, My thoughts be bloody, or be nothing worth!'"
+            ),
+        },
+        "critic": {
+            "dist": {"shame": 0.55, "ambivalence": 0.45},
+            "n_sources": 2,
+        },
+        "evidence": [
+            {
+                "critic": "A. C. Bradley", "year": 1904, "work": "Shakespearean Tragedy",
+                "source_file": "bradley_shakespearean_tragedy.txt",
+                "quote": quote(BRADLEY, "strikes him with shame as he remembers", 200, 300),
+                "mapped_to": {"shame": 1.0},
+                "rejects": [],
+                "note": "Bradley names the emotion directly: Fortinbras's army 'strikes him with shame.'",
+            },
+            {
+                "critic": "William Hazlitt", "year": 1817, "work": "Characters of Shakespear's Plays",
+                "source_file": "hazlitt_characters_of_shakespeares_plays.txt",
+                "quote": quote(HAZLITT, "he is sensible of his own weakness, taxes himself with it", 0, 320),
+                "mapped_to": {"ambivalence": 1.0},
+                "rejects": [],
+                "note": "Hazlitt reads the self-castigation as Hamlet trying to reason himself out of his own hesitation -- the same rationalisation frame as his 3.3 reading.",
+            },
+        ],
+    },
 ]
 
 payload = {
     "schema_version": 1,
-    "scope": "PILOT anchor set -- Hamlet only, hand-curated from public-domain criticism.",
+    "scope": "Hamlet-only anchor set, hand-curated from public-domain criticism (5 scenes, expanded from the 2-anchor pilot).",
     "method": (
         "Quotes are sliced programmatically from the downloaded source texts by "
         "unique key phrase (see scripts/build_anchor_set.py), never retyped. The "

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "scope": "PILOT anchor set -- Hamlet only, hand-curated from public-domain criticism.",
+  "scope": "Hamlet-only anchor set, hand-curated from public-domain criticism (5 scenes, expanded from the 2-anchor pilot).",
   "method": "Quotes are sliced programmatically from the downloaded source texts by unique key phrase (see scripts/build_anchor_set.py), never retyped. The mapping from critical prose to the schema is the only judgement applied, and every mapping keeps its source quote for audit.",
   "caveat": "The critic distributions are curated by the project author, not yet by the extraction pipeline. They exist to make the prefix-only control decisive on a pilot; they are NOT the Label A deliverable.",
   "anchors": [
@@ -133,6 +133,173 @@
             "desire": 0.3
           },
           "rejects": []
+        }
+      ]
+    },
+    {
+      "row_id": "hamlet:2.2:Hamlet_Ham",
+      "play_id": "hamlet",
+      "scene_id": "hamlet:2.2",
+      "character_id": "Hamlet_Ham",
+      "character_label": "Hamlet",
+      "spoken": {
+        "dist": {
+          "shame": 0.45,
+          "resolve": 0.35,
+          "contempt": 0.2
+        },
+        "rationale": "Dialogue-only reading: most of the soliloquy is self-directed abuse for cowardice ('rogue and peasant slave', 'pigeon-liver'd'), but it turns at the close into a concrete tactical plan -- the play to catch the King's conscience."
+      },
+      "critic": {
+        "dist": {
+          "grief": 0.1667,
+          "despair": 0.1667,
+          "ambivalence": 0.3333,
+          "guilt": 0.2333,
+          "desire": 0.1
+        },
+        "n_sources": 3
+      },
+      "evidence": [
+        {
+          "critic": "A. C. Bradley",
+          "year": 1904,
+          "work": "Shakespearean Tragedy",
+          "source_file": "bradley_shakespearean_tragedy.txt",
+          "quote": "rogue and peasant slave am I,' and IV. iv., 'How all occasions do inform against me') he reproaches himself bitterly for the neglect of his duty. When he reflects on the possible causes of this neglect he never mentions among them a moral scruple. When the Ghost appears in the Queen's chamber he confesses, conscience-stricken, that, lapsed in time and passion, he has let go by the acting of its command; but he does not plead that his conscience stoo",
+          "mapped_to": {
+            "despair": 0.5,
+            "grief": 0.5
+          },
+          "rejects": [
+            "Freud"
+          ],
+          "note": "Same chronic-melancholy thesis as 1.2. Bradley explicitly denies this soliloquy names a moral scruple as the cause of delay -- a direct rejection of the guilt/conscience reading."
+        },
+        {
+          "critic": "S. T. Coleridge",
+          "year": 1818,
+          "work": "Lectures and Notes on Shakespeare",
+          "source_file": "coleridge_shakespeare_notes_lectures.txt",
+          "quote": "rogue and peasant slave am I!” &c. This is Shakespeare’s own attestation to the truth of the idea of Hamlet which I have before put forth. _Ib._— “The spirit that I have seen, May be a devil: and the devil hath power To assume a pleasing shape; yea, and, perhaps Out of my weakness,",
+          "mapped_to": {
+            "ambivalence": 1.0
+          },
+          "rejects": [],
+          "note": "Coleridge cites this soliloquy as Shakespeare's own confirmation of his aversion-to-action thesis."
+        },
+        {
+          "critic": "Sigmund Freud",
+          "year": 1913,
+          "work": "The Interpretation of Dreams",
+          "source_file": "freud_interpretation_of_dreams.txt",
+          "quote": "The loathing which ought to drive him to revenge is thus replaced in him by self-reproaches, by conscientious scruples, which represent to him that he himself is no better than the murderer whom he is to punish. I have thus translated into consciousness what had to remain unconscious in the mind of the hero",
+          "mapped_to": {
+            "guilt": 0.7,
+            "desire": 0.3
+          },
+          "rejects": [
+            "Bradley"
+          ],
+          "note": "Reads the self-reproach as displaced oedipal guilt, not neutral self-assessment -- directly contradicts Bradley's denial of a conscience-based reading."
+        }
+      ]
+    },
+    {
+      "row_id": "hamlet:3.1:Hamlet_Ham",
+      "play_id": "hamlet",
+      "scene_id": "hamlet:3.1",
+      "character_id": "Hamlet_Ham",
+      "character_label": "Hamlet",
+      "spoken": {
+        "dist": {
+          "despair": 0.5,
+          "dread": 0.35,
+          "resolve": 0.15
+        },
+        "rationale": "Dialogue-only reading of 'To be, or not to be': weighs the 'whips and scorns' of life against death, dwelling on suffering and the unknown ('the dread of something after death'), and ends resigned rather than resolved."
+      },
+      "critic": {
+        "dist": {
+          "dread": 0.3,
+          "despair": 0.2,
+          "ambivalence": 0.5
+        },
+        "n_sources": 2
+      },
+      "evidence": [
+        {
+          "critic": "A. C. Bradley",
+          "year": 1904,
+          "work": "Shakespearean Tragedy",
+          "source_file": "bradley_shakespearean_tragedy.txt",
+          "quote": "eep, when he is in his rage, when he is awake in bed, when he is gaming, as if there were in none of these cases the least obstacle (III. iii. 89 ff.).] [Footnote 35: It is surprising to find quoted, in support of the conscience view, the line 'Thus conscience does make cowards of us all,' and to observe the total misinterpretation of the soliloquy _To be or not to be_, from which the line comes. In this soliloquy Hamlet is not thinking of the duty laid upon him at all. He is debating the question of suicide. No one oppressed by the",
+          "mapped_to": {
+            "dread": 0.6,
+            "despair": 0.4
+          },
+          "rejects": [],
+          "note": "Bradley insists the soliloquy is about the general dread of suicide/the afterlife, not about Hamlet's duty at all -- rejecting the popular 'conscience' (guilt-driven delay) gloss on this scene."
+        },
+        {
+          "critic": "Samuel Johnson",
+          "year": 1765,
+          "work": "Notes to Shakespeare, Vol. III: The Tragedies",
+          "source_file": "johnson_notes_shakespeare_vol3_tragedies.txt",
+          "quote": "To be, or not to be?] Of this celebrated soliloquy, which bursting from a man distracted with contrariety of desires, and overwhelmed with the magnitude of his own purposes, is connected rather in the speaker's mind, than on his tongue, I shall endeavour to discover the train, and to shew how one sentiment produces another. Hamlet, knowing himself injured in the most",
+          "mapped_to": {
+            "ambivalence": 1.0
+          },
+          "rejects": [],
+          "note": "Johnson reads the speech as literally 'bursting from a man distracted with contrariety of desires.'"
+        }
+      ]
+    },
+    {
+      "row_id": "hamlet:4.4:Hamlet_Ham",
+      "play_id": "hamlet",
+      "scene_id": "hamlet:4.4",
+      "character_id": "Hamlet_Ham",
+      "character_label": "Hamlet",
+      "spoken": {
+        "dist": {
+          "resolve": 0.55,
+          "shame": 0.25,
+          "contempt": 0.2
+        },
+        "rationale": "Dialogue-only reading of 'How all occasions do inform against me': opens self-critical but builds to an explicit vow -- 'O, from this time forth, My thoughts be bloody, or be nothing worth!'"
+      },
+      "critic": {
+        "dist": {
+          "shame": 0.55,
+          "ambivalence": 0.45
+        },
+        "n_sources": 2
+      },
+      "evidence": [
+        {
+          "critic": "A. C. Bradley",
+          "year": 1904,
+          "work": "Shakespearean Tragedy",
+          "source_file": "bradley_shakespearean_tragedy.txt",
+          "quote": "his way to the shore he meets the army of Fortinbras on its march to Poland; and the sight of these men going cheerfully to risk death 'for an egg-shell,' and 'making mouths at the invisible event,' strikes him with shame as he remembers how he, with so much greater cause for action, 'lets all sleep;' and he breaks out into the soliloquy, 'How all occasions do inform against me!' This great speech, in itself not inferior to the famous 'To be or not to be,' is absent not only from the First Quarto but from the Folio. It is therefore",
+          "mapped_to": {
+            "shame": 1.0
+          },
+          "rejects": [],
+          "note": "Bradley names the emotion directly: Fortinbras's army 'strikes him with shame.'"
+        },
+        {
+          "critic": "William Hazlitt",
+          "year": 1817,
+          "work": "Characters of Shakespear's Plays",
+          "source_file": "hazlitt_characters_of_shakespeares_plays.txt",
+          "quote": "he is sensible of his own weakness, taxes himself with it, and tries to reason himself out of it: How all occasions do inform against me, And spur my dull revenge! What is a man, If his chief good and market of his time Be but to sleep and feed? A beast; no more. Sure he that made us with such large discourse, Looking before and after, gave us not That capability and god-lik",
+          "mapped_to": {
+            "ambivalence": 1.0
+          },
+          "rejects": [],
+          "note": "Hazlitt reads the self-castigation as Hamlet trying to reason himself out of his own hesitation -- the same rationalisation frame as his 3.3 reading."
         }
       ]
     }
