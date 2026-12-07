@@ -25,3 +25,11 @@ results/prefix_only*/
 # every critic label, and tests/test_anchors.py asserts each quote appears
 # verbatim in the file it is attributed to -- that guarantee is unverifiable if
 # the sources are not in the repo.
+
+.DS_Store
+.claude/worktrees/
+.claude/settings.local.json
+.aider-desk/
+.env
+.env.local
+*.pem
